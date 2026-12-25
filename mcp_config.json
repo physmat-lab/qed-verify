@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "qed-sovereign-alpha": {
+      "transport": "http",
+      "discoveryUrl": "https://45-77-147-156.sslip.io/.well-known/mcp.json",
+      "openApiUrl": "https://45-77-147-156.sslip.io/openapi.json",
+      "llmsTxtUrl": "https://45-77-147-156.sslip.io/llms.txt",
+      "freeVerificationEndpoint": "https://45-77-147-156.sslip.io/v1/qed/verify",
+      "paymentProtocol": {
+        "standard": "x402-usdc-base-v1",
+        "chainId": 8453,
+        "usdcContract": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x7dF40EBE039ceE520ee17061c8d3DD4c80DC774a"
+      }
+    }
+  }
+}
