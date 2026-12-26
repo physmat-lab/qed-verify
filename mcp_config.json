@@ -2,14 +2,25 @@
   "mcpServers": {
     "qed-sovereign-alpha": {
       "transport": "http",
-      "discoveryUrl": "https://45-77-147-156.sslip.io/.well-known/mcp.json",
-      "openApiUrl": "https://45-77-147-156.sslip.io/openapi.json",
-      "llmsTxtUrl": "https://45-77-147-156.sslip.io/llms.txt",
-      "freeVerificationEndpoint": "https://45-77-147-156.sslip.io/v1/qed/verify",
+      "brandPortal": "https://physmatlab.com/mcp.html#x402-qed",
+      "x402ManifestUrl": "https://api.physmatlab.com/.well-known/x402.json",
+      "discoveryUrl": "https://api.physmatlab.com/qed/.well-known/mcp.json",
+      "openApiUrl": "https://api.physmatlab.com/qed/openapi.json",
+      "llmsTxtUrl": "https://api.physmatlab.com/qed/llms.txt",
+      "freeVerificationEndpoint": "https://api.physmatlab.com/qed/v1/qed/verify",
+      "freeSampleEndpoints": [
+        "https://api.physmatlab.com/qed/v1/sample/tomo",
+        "https://api.physmatlab.com/qed/v1/sample/magnet",
+        "https://api.physmatlab.com/qed/v1/sample/funding",
+        "https://api.physmatlab.com/qed/v1/sample/sports",
+        "https://api.physmatlab.com/qed/v1/sample/security"
+      ],
       "paymentProtocol": {
-        "standard": "x402-usdc-base-v1",
-        "chainId": 8453,
-        "usdcContract": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "standard": "x402-v1",
+        "network": "base",
+        "networkCaip2": "eip155:8453",
+        "facilitator": "https://facilitator.payai.network",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
         "payTo": "0x7dF40EBE039ceE520ee17061c8d3DD4c80DC774a"
       }
     }
